@@ -1,0 +1,13 @@
+# dependencies
+node_modules/
+
+# secrets — NEVER commit these
+.env
+
+# build / misc
+dist/
+*.log
+.DS_Store
+
+.npmrc
+
